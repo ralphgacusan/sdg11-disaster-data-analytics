@@ -2,7 +2,7 @@
 
 An end-to-end R data analytics project that integrates housing, demographic, health, evacuation, and disaster-related datasets across all **1,632 municipalities** of the Philippines to identify drivers of disaster vulnerability and impact, and presents the results through an interactive **R Shiny dashboard**.
 
-## Overview
+## 
 
 The Philippines is ranked the most disaster-prone country in the world (WorldRiskIndex 2025). While Republic Act 10121 mandates disaster risk reduction and management at the local level, disaster impact still varies significantly across municipalities with similar hazard exposure. This project combines public datasets from the **Philippine Statistics Authority (PSA) OpenSTAT** and the **UN OCHA Humanitarian Data Exchange (HDX)** into a single municipal-level dataset, then applies classification, regression, and clustering techniques to uncover the structural and institutional predictors of disaster severity.
 
